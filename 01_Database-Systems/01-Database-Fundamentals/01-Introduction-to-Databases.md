@@ -5,12 +5,14 @@ Data refers to raw, unorganized facts, figures, or observations—such as number
 Information in a DBMS is processed, organized, and structured data that has been given context to make it meaningful and useful for decision-making.
 ## Data vs. Information in DBMS
 
-Feature|	Data	|Information
-|--|--|--
-Nature|	Raw, isolated facts and figures	|Processed, organized, and contextualized data
-Storage|	Stored directly inside database |tables/records	Generated dynamically using SQL queries, views, or reports
-Meaning	|Lacks inherent context on its own	|Carries clear meaning and answers specific questions
-Decision-Making|	Cannot be used directly for business decisions|	Directly supports analysis and decision-making
+| Basis | Data | Information |
+| --- | --- | --- |
+| Definition | Raw facts and figures | Processed and meaningful data |
+| Nature | Unorganized or unprocessed | Organized and structured |
+| Meaning | May lack context | Provides meaningful context |
+| Dependency | Does not necessarily depend on information | Derived from data |
+| Example | 85, 90, 75 | Average marks = 83.33 |
+
 ## What is metadata?
 metadata is "data about data". It describes the structure, properties, rules, and context of the actual data stored in a database, allowing the system and users to organize, locate, and manage records effectively.
 In relational databases, metadata is stored in a special repository called the Data Dictionary or System Catalog
@@ -39,7 +41,7 @@ Free-form content with no predefined data model—often the bulk of enterprise d
         • Storage: Object storage (S3, GCS) and data lakes, often paired with metadata tables or vector indexes for search and AI.
 
         • Trade-offs: Carries rich context, but requires preprocessing, embeddings, NLP, or vision models to query effectively.
-## Comparison
+## Comparsion
 
 Dimension	|Structured|	Semi-Structured|	Unstructured
 |--|--|--|--
@@ -167,7 +169,19 @@ Examples|	Student tables, product inventory records|	MySQL, PostgreSQL, MongoDB,
 # Introduction to RDBMS
 RDBMS stands for **Relational Database Management Systems** .
 
-A database is an organized collection of data stored in a computer system and usually controlled by a database management system (DBMS). It is a program that allows us to create, delete, and update a relational database.
+A Relational Database Management System (RDBMS) is a
+software system used to create, manage, retrieve, and
+manipulate data stored in relational databases.
+
+A relational database organizes data into tables
+consisting of rows and columns. Relationships between
+tables can be established using keys.
+
+Examples of RDBMS:
+- MySQL
+- PostgreSQL
+- Oracle Database
+- Microsoft SQL Server
 
 - Data is organized in a structured, tabular format
 
