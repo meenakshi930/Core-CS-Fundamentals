@@ -22,7 +22,6 @@
 - Applications in AI/ML
 - Quick Revision Notes
 - Interview Questions and Answers
-- Learning Outcomes
 - References
 
 ---
